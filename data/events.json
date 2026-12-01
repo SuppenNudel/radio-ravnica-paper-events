@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T23:07:00.138059",
+  "generated_at": "2026-12-01T20:01:13.710572",
   "server_id": "783441128119730236",
-  "count": 6,
+  "count": 7,
   "events": [
     {
       "id": 166,
@@ -164,6 +164,33 @@
       ],
       "url": "https://pauperwithpurpose.de/",
       "image_url": "https://i.imgur.com/Co6An5s.jpeg"
+    },
+    {
+      "id": 168,
+      "thread_id": "1577414280536399896",
+      "title": "Store Championship - Nauctis: The Sunken Realm",
+      "start_at": "2027-02-27T14:00:00+01:00",
+      "end_at": "2027-02-27T19:00:00+01:00",
+      "location_name": "Sonnenhang 17",
+      "location_address": "Sonnenhang 17, 50127 Bergheim-Quadrath-Ichendorf, Deutschland",
+      "location_city": "Bergheim",
+      "location_country": "Deutschland",
+      "location_lat": 50.9389621,
+      "location_lng": 6.7039768,
+      "location_state": "Nordrhein-Westfalen",
+      "location_url": "https://maps.google.com/?cid=17446176894794290412",
+      "location_osm_type": null,
+      "location_osm_id": null,
+      "location_place_id": "ChIJW12vYIw4v0cR7FTXtnNFHfI",
+      "fee_from": 10.5,
+      "fee_to": null,
+      "fee_currency": "EUR",
+      "event_type": "Store Championship",
+      "formats": [
+        "Standard"
+      ],
+      "url": "https://www.tabletop-dragon.de/shop_de/events/magic-the-gathering-store-championship-nauctis-the-sunken-realm.html",
+      "image_url": "https://www.tabletop-dragon.de/media/catalog/product/cache/efc53a01ba4d2eb04702f4521dbd4033/m/t/mtg_champ_nauctis.png"
     }
   ]
 }
