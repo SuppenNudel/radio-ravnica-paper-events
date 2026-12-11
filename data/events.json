@@ -1,35 +1,8 @@
 {
-  "generated_at": "2026-12-10T23:07:00.017998",
+  "generated_at": "2026-12-11T21:00:02.963468",
   "server_id": "783441128119730236",
   "count": 6,
   "events": [
-    {
-      "id": 161,
-      "thread_id": "1570906106178314260",
-      "title": "MTG in GP - Pauper",
-      "start_at": "2026-12-11T19:00:00+02:00",
-      "end_at": "2026-12-11T23:00:00+02:00",
-      "location_name": "CVJM G\u00f6ppingen e.V.",
-      "location_address": "Ulrichstra\u00dfe 29, 73033 G\u00f6ppingen, Deutschland",
-      "location_city": "G\u00f6ppingen",
-      "location_country": "Deutschland",
-      "location_lat": 48.7087932,
-      "location_lng": 9.6539023,
-      "location_state": "Baden-W\u00fcrttemberg",
-      "location_url": "https://www.cvjm-gp.de/",
-      "location_osm_type": null,
-      "location_osm_id": null,
-      "location_place_id": "ChIJyaSSQ_KjmUcRlywAxu5hREw",
-      "fee_from": 6.0,
-      "fee_to": null,
-      "fee_currency": "EUR",
-      "event_type": null,
-      "formats": [
-        "Pauper"
-      ],
-      "url": "https://mtg-in-gp.de/",
-      "image_url": "https://cdn.discordapp.com/attachments/807753120175882240/1487449072100053112/Logo-big.png?ex=69c92e66&is=69c7dce6&hm=8c0c538bd0d1db2bc6c063d5e576cbac27f714b3599398d87627cb0815f56077&"
-    },
     {
       "id": 167,
       "thread_id": "1576266432524853588",
@@ -83,6 +56,33 @@
       ],
       "url": "https://discord.com/channels/1171912804874334248/1318995541660667905",
       "image_url": "https://media.discordapp.net/attachments/1310488840443789344/1318997513990045707/Cover_Link.png?ex=69fec9e9&is=69fd7869&hm=491f2c52d6b44bb8e42df5975137068e7b145413b636d721d6f459c4e2643bdb&=&format=webp&quality=lossless&width=930&height=930"
+    },
+    {
+      "id": 171,
+      "thread_id": "1581052967023280396",
+      "title": "MTG in GP - Pauper",
+      "start_at": "2027-01-08T19:00:00+02:00",
+      "end_at": "2027-01-08T23:00:00+02:00",
+      "location_name": "CVJM G\u00f6ppingen e.V.",
+      "location_address": "Ulrichstra\u00dfe 29, 73033 G\u00f6ppingen, Deutschland",
+      "location_city": "G\u00f6ppingen",
+      "location_country": "Deutschland",
+      "location_lat": 48.7087932,
+      "location_lng": 9.6539023,
+      "location_state": "Baden-W\u00fcrttemberg",
+      "location_url": "https://www.cvjm-gp.de/",
+      "location_osm_type": null,
+      "location_osm_id": null,
+      "location_place_id": "ChIJyaSSQ_KjmUcRlywAxu5hREw",
+      "fee_from": 6.0,
+      "fee_to": null,
+      "fee_currency": "EUR",
+      "event_type": null,
+      "formats": [
+        "Pauper"
+      ],
+      "url": "https://mtg-in-gp.de/",
+      "image_url": "https://cdn.discordapp.com/attachments/807753120175882240/1487449072100053112/Logo-big.png?ex=69c92e66&is=69c7dce6&hm=8c0c538bd0d1db2bc6c063d5e576cbac27f714b3599398d87627cb0815f56077&"
     },
     {
       "id": 163,
